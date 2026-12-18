@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAVIOUR — Auto Detailing & Nano Ceramic Coating | Kebayoran Baru, Jakarta Selatan</title>
+<meta name="description" content="Detailing, nano ceramic coating, dan glass coating di Hang Tuah, Kebayoran Baru, Jakarta Selatan. Update pengerjaan harian, booking langsung lewat WhatsApp.">
+<meta name="theme-color" content="#0B0B0D">
+<!-- Pratinjau saat link dibagikan (IG/WA). Setelah deploy, ganti og:image dengan URL lengkap, mis. https://username.github.io/repo/img/bmw-hero.jpg -->
+<meta property="og:title" content="SAVIOUR — Auto Detailing & Nano Ceramic Coating">
+<meta property="og:description" content="Lindungi cat, maksimalkan kilau. Booking langsung lewat WhatsApp.">
+<meta property="og:image" content="img/bmw-hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--bg:#0B0B0D;--panel:#141418;--line:#26262d;--red:#D91E2A;--red-d:#b5171f;--mute:#a7a7b0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:#fff;font:400 16px/1.65 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Oswald',sans-serif;line-height:1.08;letter-spacing:.015em;text-transform:uppercase;font-weight:600}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:88px 0}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+h2{font-size:clamp(2rem,6.5vw,3.1rem);margin-bottom:14px}
+h2::before{content:"";display:block;width:44px;height:3px;background:var(--red);margin-bottom:20px}
+.lead{color:var(--mute);max-width:560px;margin-bottom:44px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;font:600 .95rem 'Inter',sans-serif;border:1.5px solid var(--red);background:var(--red);color:#fff;border-radius:2px;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--red-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border-color:#4a4a53}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.sm{padding:10px 16px;font-size:.85rem}
+
+/* navbar */
+.nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,11,13,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.55rem 'Oswald',sans-serif;letter-spacing:.2em}
+.logo span{color:var(--red)}
+.menu{display:none;gap:30px;font-size:.92rem;color:var(--mute)}
+.menu a:hover{color:#fff}
+.nav-r{display:flex;align-items:center;gap:10px}
+.burger{background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer;padding:6px}
+.drawer{display:none;flex-direction:column;background:var(--panel)}
+.drawer.open{display:flex}
+.drawer a{padding:15px 20px;border-top:1px solid var(--line);color:var(--mute)}
+@media(min-width:860px){.menu{display:flex}.burger,.drawer{display:none!important}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 48px;overflow:hidden;
+  background:#0B0B0D url('img/bmw-hero.jpg') center 55%/cover no-repeat} /* FOTO HERO: ganti file img/bmw-hero.jpg */
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,13,.6) 0%,rgba(11,11,13,.25) 28%,rgba(11,11,13,.92) 80%,#0B0B0D 100%)}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(2.7rem,10.5vw,5.6rem);max-width:11ch;margin-bottom:20px;font-weight:700}
+.hero h1::before{content:"";display:block;width:64px;height:4px;background:var(--red);margin-bottom:22px}
+.hero p{max-width:540px;color:#d6d6dc;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.quick{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.9rem;color:#d6d6dc}
+.quick a{display:inline-flex;align-items:center;gap:9px}
+.quick a:hover{color:#fff}
+.quick i{color:var(--red)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#25D366;margin-right:8px;box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+.dot.off{background:#888;box-shadow:none}
+
+/* video */
+.vids{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.vid{flex:0 0 62%;scroll-snap-align:start}
+@media(min-width:800px){.vids{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;gap:24px;max-width:900px}.vid{flex:none}}
+.thumb{position:relative;display:block;aspect-ratio:9/16;overflow:hidden;background:#000;border:1px solid var(--line)}
+.thumb img,.thumb iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.thumb img{transition:transform .4s}
+.thumb:hover img{transform:scale(1.04)}
+.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.6));pointer-events:none}
+.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1;width:64px;height:44px;border-radius:12px;background:var(--red);display:grid;place-items:center;font-size:1.05rem;transition:background .2s}
+.thumb:hover .play{background:var(--red-d)}
+.vid h3{font:600 1rem/1.4 'Inter',sans-serif;text-transform:none;letter-spacing:0;margin-top:14px}
+.vid small{color:var(--mute);font-size:.85rem}
+.brandline{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);color:var(--mute);font-size:.88rem}
+
+/* cards */
+.grid4{display:grid;gap:18px}
+@media(min-width:640px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);padding:30px 26px;border-radius:2px;transition:border-color .25s}
+.alt .card{background:var(--bg)}
+.card:hover{border-color:var(--red)}
+.card i{color:var(--red);font-size:1.5rem;margin-bottom:20px;display:block}
+.card h3{font-size:1.25rem;margin-bottom:10px}
+.card p{color:var(--mute);font-size:.95rem}
+
+/* process */
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:26px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font:700 2.6rem/1 'Oswald',sans-serif;color:transparent;-webkit-text-stroke:1px var(--red)}
+.step h3{font-size:1.3rem;margin-bottom:6px}
+.step p{color:var(--mute);font-size:.96rem;max-width:560px}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr);gap:24px}.step{grid-template-columns:1fr;border:0!important;border-top:1px solid var(--line)!important;padding:24px 0 0}}
+
+/* before-after */
+.ba-grid{max-width:820px}
+.ba{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);background:#000;user-select:none;--pos:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos))}
+/* efek contoh saja — HAPUS class demo-before / demo-after saat pakai foto asli */
+.demo-before{filter:brightness(.75) contrast(.75) saturate(.5) blur(.6px)}
+.demo-after{filter:brightness(1.1) contrast(1.2) saturate(1.1)}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;pointer-events:none}
+.ba .bar::after{content:"\f337";font:900 .9rem "Font Awesome 6 Free";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 2px 12px rgba(0,0,0,.6)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:12px;padding:4px 10px;font:600 .72rem 'Inter';background:rgba(0,0,0,.72);pointer-events:none}
+.tag.l{left:12px}.tag.r{right:12px;background:var(--red)}
+.cap{margin-top:12px;color:var(--mute);font-size:.9rem}
+
+/* services */
+.svc{display:grid;gap:20px}
+@media(min-width:900px){.svc{grid-template-columns:repeat(3,1fr)}}
+.pkg{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);padding:32px 28px;transition:border-color .25s,transform .25s}
+.pkg:hover{border-color:var(--red);transform:translateY(-4px)}
+.pkg.feat{border-color:var(--red);background:linear-gradient(180deg,#1b1215,var(--panel) 40%)}
+.pkg .badge{align-self:flex-start;background:var(--red);font:600 .72rem 'Inter';padding:3px 10px;margin-bottom:16px}
+.pkg h3{font-size:1.55rem;margin-bottom:12px}
+.pkg>p{color:var(--mute);font-size:.95rem;margin-bottom:18px}
+.pkg ul{list-style:none;margin-bottom:24px;flex:1}
+.pkg li{padding:9px 0 9px 28px;position:relative;font-size:.93rem;border-top:1px solid var(--line)}
+.pkg li::before{content:"\f00c";font:900 .75rem "Font Awesome 6 Free";color:var(--red);position:absolute;left:0;top:13px}
+.pkg label{font-size:.8rem;color:var(--mute);margin-bottom:6px}
+.pkg select{width:100%;background:var(--bg);color:#fff;border:1px solid #3a3a42;border-radius:2px;padding:13px;font:inherit;margin-bottom:14px}
+.note{margin-top:24px;color:var(--mute);font-size:.88rem}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+.gal a{position:relative;aspect-ratio:1;overflow:hidden;background:var(--panel)}
+.gal img{width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));transform-origin:var(--o,50% 50%);transition:transform .5s}
+.gal a:hover img{transform:scale(calc(var(--z,1) + .08))}
+.gal a::after{content:"\f16d  Lihat di Instagram";font:600 .82rem "Font Awesome 6 Brands","Inter";position:absolute;inset:auto 0 0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:opacity .3s}
+.gal a:hover::after{opacity:1}
+
+/* faq */
+.faq{max-width:760px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font:600 1.02rem 'Inter';position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font:400 1.7rem 'Oswald';color:var(--red);transition:transform .25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{color:var(--mute);padding:0 40px 22px 0}
+
+/* cta band */
+.band{padding:72px 0;background:linear-gradient(90deg,#1a0d10,var(--panel));border-block:1px solid var(--line)}
+.band .wrap{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.band h2{margin:0;max-width:16ch}
+@media(min-width:800px){.band .wrap{flex-direction:row;align-items:center;justify-content:space-between}}
+
+/* location */
+.loc{display:grid;gap:32px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1.2fr}}
+.info li{list-style:none;display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info i{color:var(--red);width:20px;margin-top:5px}
+.info b{display:block}
+.info small{color:var(--mute);font-size:.92rem}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.map{min-height:360px;border:1px solid var(--line);overflow:hidden;background:var(--panel)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.6) invert(.9) contrast(.9)}
+
+footer{padding:30px 0 100px;border-top:1px solid var(--line);color:var(--mute);font-size:.88rem;text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;font-size:1.9rem;box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">SAVI<span>O</span>UR</a>
+    <nav class="menu" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#paket">Paket</a><a href="#lokasi">Lokasi</a>
+    </nav>
+    <div class="nav-r">
+      <a class="btn sm" href="https://wa.me/62818757424?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20booking%20detailing%20untuk%20mobil%20saya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Booking WA</a>
+      <button class="burger" id="burger" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#paket">Paket</a><a href="#lokasi">Lokasi</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" style="padding-bottom:48px">
+  <div class="wrap">
+    <h1>Cat terlindungi. Kilau maksimal.</h1>
+    <p>Auto detailing dan nano ceramic coating di Kebayoran Baru. Anda mendapat update progres pengerjaan setiap hari, jadi tahu persis kondisi mobil Anda sampai selesai.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/62818757424?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20booking%20detailing%20untuk%20mobil%20saya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp</a>
+      <a class="btn ghost" href="#paket">Lihat Layanan</a>
+    </div>
+    <div class="quick">
+      <span id="status"><span class="dot"></span>Setiap hari 08.00 – 17.00 WIB</span>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Hang+Tuah+I+No.+4,+Kebayoran+Baru,+Jakarta+Selatan+12120" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Rute ke lokasi</a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @saviourautodetailing</a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO YOUTUBE -->
+<section class="videos">
+  <div class="wrap">
+    <h2 class="rv">Tonton Hasil Kerja Kami</h2>
+    <p class="lead rv">Proses dan hasil pengerjaan ada di channel YouTube SAVIOUR autodetailing.</p>
+    <!-- ===== GANTI VIDEO DI SINI =====
+         Format YouTube Shorts (vertikal). Isi data-id dengan ID Shorts (bagian setelah /shorts/ pada link).
+         Thumbnail otomatis dari YouTube, video diputar langsung di kartu saat diketuk.
+         Ganti judul (h3) sesuai isi video aslinya. -->
+    <div class="vids rv">
+      <article class="vid" data-id="rhXGlVFNyrY">
+        <a class="thumb" href="https://www.youtube.com/shorts/rhXGlVFNyrY" target="_blank" rel="noopener" aria-label="Putar video 1">
+          <img src="https://img.youtube.com/vi/rhXGlVFNyrY/hqdefault.jpg" alt="Video Saviour 1" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span>
+        </a>
+        <h3>Hasil kerja terbaru 1</h3><small>SAVIOUR autodetailing</small>
+      </article>
+      <article class="vid" data-id="hNkPemwdXP0">
+        <a class="thumb" href="https://www.youtube.com/shorts/hNkPemwdXP0" target="_blank" rel="noopener" aria-label="Putar video 2">
+          <img src="https://img.youtube.com/vi/hNkPemwdXP0/hqdefault.jpg" alt="Video Saviour 2" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span>
+        </a>
+        <h3>Hasil kerja terbaru 2</h3><small>SAVIOUR autodetailing</small>
+      </article>
+      <article class="vid" data-id="guzGTk54evc">
+        <a class="thumb" href="https://www.youtube.com/shorts/guzGTk54evc" target="_blank" rel="noopener" aria-label="Putar video 3">
+          <img src="https://img.youtube.com/vi/guzGTk54evc/hqdefault.jpg" alt="Video Saviour 3" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span>
+        </a>
+        <h3>Hasil kerja terbaru 3</h3><small>SAVIOUR autodetailing</small>
+      </article>
+    </div>
+    <p class="note rv"><a class="btn ghost sm" href="https://www.youtube.com/results?search_query=SAVIOUR+autodetailing" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Lihat video lainnya di YouTube</a></p>
+    <p class="brandline rv">Pernah menangani Porsche, Ferrari, Land Rover, BMW, Mini Cooper, Mazda, dan Chevrolet.</p>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="layanan" class="alt">
+  <div class="wrap">
+    <h2 class="rv">Kenapa Saviour</h2>
+    <p class="lead rv">Mobil Anda dikerjakan secara terbuka. Tidak hanya dititipkan lalu ditunggu tanpa kabar.</p>
+    <div class="grid4">
+      <div class="card rv"><i class="fa-solid fa-camera-retro"></i><h3>Update Pengerjaan Harian</h3><p>Foto dan kabar progres dikirim setiap hari lewat WhatsApp selama mobil di workshop.</p></div>
+      <div class="card rv"><i class="fa-solid fa-car-side"></i><h3>Spesialis Mobil Eropa &amp; Harian</h3><p>Terbiasa menangani Porsche, BMW, Land Rover, sampai mobil harian keluarga.</p></div>
+      <div class="card rv"><i class="fa-solid fa-droplet"></i><h3>Material Nano Ceramic Berkualitas</h3><p>Lapisan pelindung yang menjaga cat tetap berkilau dan lebih mudah dibersihkan.</p></div>
+      <div class="card rv"><i class="fa-solid fa-location-crosshairs"></i><h3>Lokasi Strategis</h3><p>Di Jl. Hang Tuah, Kebayoran Baru, mudah dijangkau dari seluruh Jakarta Selatan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ALUR -->
+<section>
+  <div class="wrap">
+    <h2 class="rv">Alur Pengerjaan</h2>
+    <p class="lead rv">Dari chat pertama sampai kunci mobil kembali ke tangan Anda.</p>
+    <div class="steps">
+      <div class="step rv"><div><h3>Konsultasi</h3><p>Kirim foto mobil dan ceritakan kebutuhan Anda lewat WhatsApp.</p></div></div>
+      <div class="step rv"><div><h3>Estimasi &amp; Jadwal</h3><p>Tim kami mengonfirmasi paket, estimasi biaya, dan jadwal masuk workshop.</p></div></div>
+      <div class="step rv"><div><h3>Pengerjaan</h3><p>Mobil dikerjakan di workshop, dan progres dikirim ke Anda setiap hari.</p></div></div>
+      <div class="step rv"><div><h3>Serah Terima</h3><p>Pengecekan akhir bersama Anda, lalu mobil siap dibawa pulang.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE AFTER -->
+<section id="portofolio" class="alt">
+  <div class="wrap">
+    <h2 class="rv">Sebelum &amp; Sesudah</h2>
+    <p class="lead rv">Geser garis untuk melihat perbedaannya.</p>
+    <div class="ba-grid">
+      <div class="rv">
+        <div class="ba">
+          <!-- ===== GANTI FOTO DI SINI =====
+               "img" pertama = foto SEBELUM, "img" kedua (class after) = foto SESUDAH.
+               Ganti nilai src dengan file asli, mis. img/bmw-sebelum.jpg dan img/bmw-sesudah.jpg
+               (taruh di folder img/). Pakai sudut & ukuran foto yang sama.
+               Setelah diganti, HAPUS class "demo-before" dan "demo-after" (itu hanya efek contoh). -->
+          <img class="demo-before" src="img/bmw-hero.jpg" alt="BMW sebelum detailing" loading="lazy">
+          <img class="after demo-after" src="img/bmw-hero.jpg" alt="BMW sesudah detailing" loading="lazy">
+          <span class="tag l">Sebelum</span><span class="tag r">Sesudah</span>
+          <div class="bar"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Geser perbandingan sebelum dan sesudah">
+        </div>
+        <p class="cap">BMW Seri 3 — Exterior detailing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAKET -->
+<section id="paket">
+  <div class="wrap">
+    <h2 class="rv">Layanan &amp; Paket</h2>
+    <p class="lead rv">Biaya menyesuaikan ukuran dan kondisi mobil. Pilih ukuran, lalu tanyakan harga langsung ke tim kami.</p>
+    <div class="svc">
+      <article class="pkg rv" data-name="Exterior & Interior Detailing">
+        <h3>Exterior &amp; Interior Detailing</h3>
+        <p>Pembersihan menyeluruh luar dan dalam supaya mobil terlihat dan terasa seperti baru.</p>
+        <ul><li>Cuci detail &amp; dekontaminasi cat</li><li>Poles untuk mengurangi baret halus</li><li>Vakum &amp; pembersihan jok, karpet, dashboard</li><li>Perawatan plastik dan ban</li></ul>
+        <label for="s1">Ukuran mobil</label>
+        <select id="s1"><option>Kecil (hatchback / city car)</option><option selected>Sedang (sedan / MPV)</option><option>Besar (SUV / double cabin)</option></select>
+        <button class="btn" data-wa><i class="fa-brands fa-whatsapp"></i> Tanya Harga &amp; Booking</button>
+      </article>
+      <article class="pkg feat rv" data-name="Nano Ceramic Coating">
+        <span class="badge">Paling dicari</span>
+        <h3>Nano Ceramic Coating</h3>
+        <p>Lapisan pelindung cat jangka panjang dengan kilau dalam dan efek hidrofobik.</p>
+        <ul><li>Persiapan cat &amp; koreksi sebelum coating</li><li>Aplikasi nano ceramic coating</li><li>Perlindungan dari hujan, kotoran, dan sinar UV</li><li>Permukaan lebih mudah dicuci</li></ul>
+        <label for="s2">Ukuran mobil</label>
+        <select id="s2"><option>Kecil (hatchback / city car)</option><option selected>Sedang (sedan / MPV)</option><option>Besar (SUV / double cabin)</option></select>
+        <button class="btn" data-wa><i class="fa-brands fa-whatsapp"></i> Tanya Harga &amp; Booking</button>
+      </article>
+      <article class="pkg rv" data-name="Maintenance / Glass Coating">
+        <h3>Maintenance / Glass Coating</h3>
+        <p>Perawatan berkala untuk menjaga coating, plus pelindung kaca agar pandangan lebih jelas saat hujan.</p>
+        <ul><li>Maintenance wash untuk mobil ber-coating</li><li>Glass coating kaca depan &amp; samping</li><li>Air hujan lebih cepat meluncur</li><li>Kaca lebih mudah dibersihkan</li></ul>
+        <label for="s3">Ukuran mobil</label>
+        <select id="s3"><option>Kecil (hatchback / city car)</option><option selected>Sedang (sedan / MPV)</option><option>Besar (SUV / double cabin)</option></select>
+        <button class="btn" data-wa><i class="fa-brands fa-whatsapp"></i> Tanya Harga &amp; Booking</button>
+      </article>
+    </div>
+    <p class="note rv">Detail pekerjaan dan harga final dikonfirmasi tim Saviour setelah melihat kondisi mobil.</p>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="rv">Galeri Hasil Kerja</h2>
+    <p class="lead rv">Update terbaru ada di Instagram kami. Ketuk foto untuk membuka akun.</p>
+    <div class="gal rv">
+      <!-- ===== GANTI 6 FOTO GALERI DI SINI =====
+           Ganti src dengan foto asli (mis. img/galeri-1.jpg) dan hapus atribut style="--z..;--o.." (itu hanya crop contoh).
+           Boleh juga ganti href ke link postingan IG tertentu. -->
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 1" loading="lazy" style="--z:2.2;--o:50% 62%"></a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 2" loading="lazy" style="--z:2.4;--o:22% 58%"></a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 3" loading="lazy" style="--z:2.4;--o:78% 58%"></a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 4" loading="lazy" style="--z:2;--o:50% 40%"></a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 5" loading="lazy" style="--z:3;--o:50% 52%"></a>
+      <a href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><img src="img/bmw-hero.jpg" alt="Hasil detailing 6" loading="lazy" style="--z:1.5;--o:50% 80%"></a>
+    </div>
+    <p class="note rv"><a class="btn ghost sm" href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Lihat semua di @saviourautodetailing</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <h2 class="rv">Pertanyaan Umum</h2>
+    <div class="faq rv">
+      <details><summary>Berapa biaya detailing atau coating?</summary><p>Biaya bergantung pada paket, ukuran mobil, dan kondisi cat. Pilih paket dan ukuran di atas, lalu tekan tombol tanya harga. Tim kami akan mengonfirmasi setelah melihat kondisi mobil.</p></details>
+      <details><summary>Apakah saya dapat kabar selama mobil dikerjakan?</summary><p>Ya. Update pengerjaan dikirim setiap hari lewat WhatsApp, jadi Anda bisa memantau progres dari mana saja.</p></details>
+      <details><summary>Apakah bisa untuk mobil harian, bukan hanya mobil mewah?</summary><p>Bisa. Kami menangani mobil Eropa dan mobil harian, dengan perawatan yang disesuaikan kebutuhan masing-masing.</p></details>
+      <details><summary>Perlu booking dulu?</summary><p>Disarankan booking lewat WhatsApp supaya jadwal Anda pasti. Workshop buka setiap hari pukul 08.00 – 17.00 WIB.</p></details>
+      <details><summary>Di mana lokasi Saviour?</summary><p>Jl. Hang Tuah I No. 4, Kebayoran Baru, Jakarta Selatan 12120. Gunakan tombol Rute ke lokasi di bagian atas atau peta di bawah.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="band">
+  <div class="wrap">
+    <h2 class="rv">Mobil Anda layak dapat perlindungan terbaik</h2>
+    <a class="btn rv" href="https://wa.me/62818757424?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20booking%20detailing%20untuk%20mobil%20saya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp</a>
+  </div>
+</div>
+
+<!-- LOKASI -->
+<section id="lokasi">
+  <div class="wrap">
+    <h2 class="rv">Lokasi &amp; Kontak</h2>
+    <div class="loc">
+      <div class="rv">
+        <ul class="info">
+          <li><i class="fa-solid fa-location-dot"></i><div><b>Alamat</b><small>Jl. Hang Tuah I No. 4, Kebayoran Baru, Jakarta Selatan 12120</small></div></li>
+          <li><i class="fa-regular fa-clock"></i><div><b>Jam Buka</b><small>Senin – Minggu, 08.00 – 17.00 WIB</small></div></li>
+          <li><i class="fa-brands fa-whatsapp"></i><div><b>WhatsApp Utama</b><small><a href="https://wa.me/62818757424?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">0818757424</a></small></div></li>
+          <li><i class="fa-brands fa-whatsapp"></i><div><b>WhatsApp Alternatif</b><small><a href="https://wa.me/6281219901971?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">081219901971</a></small></div></li>
+        </ul>
+        <div class="soc">
+          <a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Hang+Tuah+I+No.+4,+Kebayoran+Baru,+Jakarta+Selatan+12120" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Rute Google Maps</a>
+          <a class="btn ghost sm" href="https://www.instagram.com/saviourautodetailing/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+          <!-- Jika sudah ada link channel YouTube resmi, ganti href di bawah -->
+          <a class="btn ghost sm" href="https://www.youtube.com/results?search_query=SAVIOUR+autodetailing" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        </div>
+      </div>
+      <div class="map rv">
+        <iframe title="Peta Saviour Autodetailing" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Jl.+Hang+Tuah+I+No.+4,+Kebayoran+Baru,+Jakarta+Selatan+12120&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Saviour Autodetailing &amp; Nano Ceramic Coating. Demo by Zee Kreasi.</div></footer>
+
+<a class="fab" href="https://wa.me/62818757424?text=Halo%20Saviour%20Autodetailing%2C%20saya%20ingin%20tanya%20layanan%20detailing." target="_blank" rel="noopener" aria-label="Chat WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+// Menu mobile
+const drawer=document.getElementById('drawer');
+document.getElementById('burger').onclick=()=>drawer.classList.toggle('open');
+drawer.querySelectorAll('a').forEach(a=>a.onclick=()=>drawer.classList.remove('open'));
+
+// Fade-in saat scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// Video YouTube: isi data-id agar thumbnail otomatis & video diputar di kartu
+document.querySelectorAll('.vid').forEach(v=>{
+  const id=v.dataset.id.trim(); if(!id) return;
+  const a=v.querySelector('.thumb');
+  a.querySelector('img').src='https://img.youtube.com/vi/'+id+'/hqdefault.jpg';
+  a.href='https://www.youtube.com/shorts/'+id;
+  a.onclick=e=>{e.preventDefault();
+    const d=document.createElement('div');d.className='thumb';
+    d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Video Saviour" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    a.replaceWith(d);};
+});
+
+// Status buka/tutup (waktu Jakarta)
+(function(){
+  const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jakarta'}));
+  const open=n.getHours()>=8&&n.getHours()<17;
+  document.getElementById('status').innerHTML=open
+    ?'<span class="dot"></span>Buka sekarang, tutup 17.00 WIB'
+    :'<span class="dot off"></span>Tutup, buka lagi 08.00 WIB';
+})();
+
+// Slider sebelum/sesudah
+document.querySelectorAll('.ba').forEach(b=>{
+  const r=b.querySelector('input');
+  const set=()=>b.style.setProperty('--pos',r.value+'%');
+  r.addEventListener('input',set);set();
+});
+
+// Tombol WA paket: pesan otomatis sesuai paket + ukuran mobil
+document.querySelectorAll('.pkg [data-wa]').forEach(btn=>{
+  btn.onclick=()=>{
+    const card=btn.closest('.pkg');
+    const msg=`Halo Saviour Autodetailing, saya ingin tanya harga & booking paket ${card.dataset.name} untuk mobil ukuran ${card.querySelector('select').value}. Mohon info estimasi biaya dan jadwal yang tersedia. Terima kasih.`;
+    window.open('https://wa.me/62818757424?text='+encodeURIComponent(msg),'_blank','noopener');
+  };
+});
+</script>
+</body>
+</html>
